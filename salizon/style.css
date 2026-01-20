@@ -1,0 +1,226 @@
+/* GLOBAL STYLES */
+* {
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f9f9f9;
+}
+
+/* --- AUTH PAGE STYLES --- */
+
+/* Auth wrapper */
+.auth-wrapper {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* BRAND PANEL */
+.brand-panel {
+    width: 45%;
+    background: linear-gradient(160deg, #c94f7c, #f8cdda);
+    color: #fff;
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.brand-panel h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.brand-panel p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+/* FORM PANEL */
+.form-panel {
+    width: 55%;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-box {
+    width: 360px;
+}
+
+.form-box h2 {
+    margin-bottom: 1.5rem;
+    color: #c94f7c;
+}
+
+/* FLOATING INPUTS */
+.input-group {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 1rem;
+}
+
+.input-group label {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #fff;
+    padding: 0 6px;
+    color: #999;
+    font-size: 0.9rem;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+    top: -6px;
+    font-size: 0.75rem;
+    color: #c94f7c;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #c94f7c;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #b0436c;
+}
+
+/* LINKS */
+.switch {
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.switch a {
+    color: #c94f7c;
+    text-decoration: none;
+}
+
+.switch a:hover {
+    text-decoration: underline;
+}
+
+/* MOBILE STYLE FOR AUTH PAGES */
+@media (max-width: 900px) {
+    .brand-panel {
+        display: none;
+    }
+    .form-panel {
+        width: 100%;
+    }
+}
+
+/* --- DASHBOARD PAGE STYLES --- */
+
+/* LAYOUT */
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 240px;
+    background: linear-gradient(160deg, #c94f7c, #f8cdda);
+    color: #fff;
+    padding: 2rem 1.5rem;
+}
+
+.sidebar h2 {
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+}
+
+.sidebar a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    margin-bottom: 1.2rem;
+    font-size: 1rem;
+}
+
+.sidebar a:hover {
+    text-decoration: underline;
+}
+
+/* MAIN CONTENT */
+.main {
+    flex: 1;
+    padding: 2rem;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.header h1 {
+    color: #c94f7c;
+}
+
+.user {
+    font-weight: 500;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 14px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    color: #c94f7c;
+    margin-bottom: 0.5rem;
+}
+
+/* WELCOME BOX */
+.welcome {
+    background: linear-gradient(135deg, #f8cdda, #fcdede);
+    padding: 2rem;
+    border-radius: 16px;
+    margin-bottom: 2rem;
+}
+
+/* MOBILE STYLE FOR DASHBOARD */
+@media (max-width: 800px) {
+    .sidebar {
+        display: none;
+    }
+}
